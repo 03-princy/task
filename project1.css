@@ -1,0 +1,66 @@
+*{
+  margin: 0px;
+}
+.logo{
+  height: 150px;
+  width: 150px;
+  padding-left: 30px ;
+}
+header{
+  background-color: antiquewhite;
+  height: 150px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+.cart{
+  background-color: orange;
+  padding:10px;
+  margin-right: 30px;
+  border-radius: 20px;
+
+  
+}
+.innerbox{
+  /* margin-top: 100px; */
+  
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  box-shadow: 0px 0px 20px rgb(236, 209, 173);
+  margin: 50px;
+  padding: 50px;
+  ;
+  
+  
+}
+.innerboxdetail{
+  width: 500px;
+ 
+}
+.innerimage{
+  height:400px;
+  width: 400px;
+  
+ 
+}
+
+.discountdiv{
+  display: flex;
+  margin-top: 10px;
+  gap: 10px;
+}
+.buydiv{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  
+}
+
+button{
+  height: 40px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
